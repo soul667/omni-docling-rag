@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
+<rect width="980" height="560" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="34" font-size="18" font-weight="700" fill="#0F172A">ViDoRe v2 Economics Reports (4-Lang 232 Queries) — Official nDCG@5</text>
+<text x="28" y="55" font-size="12" fill="#475569">Solid bar: 4-language mean (EN/FR/ES/DE)  |  Diamond marker: English-58 subset  |  Dashed line: 9B single-stage MTEB SOTA (0.6579)</text>
+<line x1="285.0" y1="76" x2="285.0" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="285.0" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.0</text>
+<line x1="412.1" y1="76" x2="412.1" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="412.1" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.2</text>
+<line x1="539.1" y1="76" x2="539.1" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="539.1" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.4</text>
+<line x1="602.6" y1="76" x2="602.6" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="602.6" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.5</text>
+<line x1="666.2" y1="76" x2="666.2" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="666.2" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.6</text>
+<line x1="729.7" y1="76" x2="729.7" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="729.7" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.7</text>
+<line x1="793.2" y1="76" x2="793.2" y2="520" stroke="#F1F5F9" stroke-width="1"/>
+<text x="793.2" y="538" font-size="11" fill="#64748B" text-anchor="middle">0.8</text>
+<line x1="703.0" y1="74" x2="703.0" y2="520" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="275" y="97" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">RSI-3: Hybrid Top-30 Wave-1 (Ours)</text>
+<rect x="285" y="85" width="477.5" height="18" rx="4" fill="#0F766E"/>
+<polygon points="783.7,89 788.7,94 783.7,99 778.7,94" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="792.7" y="97" font-size="11.5" font-weight="700" fill="#0F172A">0.7516 (EN 0.7850)</text>
+<text x="275" y="128" font-size="12" font-weight="600" fill="#0F172A" text-anchor="end">RSI-2: Pure Visual Top-20 (Ours)</text>
+<rect x="285" y="116" width="455.3" height="18" rx="4" fill="#14B8A6"/>
+<polygon points="761.7,120 766.7,125 761.7,130 756.7,125" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="770.7" y="128" font-size="11.5" font-weight="600" fill="#0F172A">0.7167 (EN 0.7503)</text>
+<text x="275" y="159" font-size="12" font-weight="600" fill="#0F172A" text-anchor="end">RSI-1: Visual Top-10 On-Demand (Ours)</text>
+<rect x="285" y="147" width="441.6" height="18" rx="4" fill="#14B8A6"/>
+<polygon points="743.3,151 748.3,156 743.3,161 738.3,156" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="752.3" y="159" font-size="11.5" font-weight="600" fill="#0F172A">0.6951 (EN 0.7214)</text>
+<text x="275" y="190" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">Argus-ColQwen3.5-9B (MTEB #1)</text>
+<rect x="285" y="178" width="418.0" height="18" rx="4" fill="#D97706"/>
+<polygon points="719.0,182 724.0,187 719.0,192 714.0,187" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="728.0" y="190" font-size="11.5" font-weight="700" fill="#0F172A">0.6579 (EN 0.6832)</text>
+<text x="275" y="221" font-size="12" font-weight="400" fill="#0F172A" text-anchor="end">v1: 3-Stage Top-10 Baseline (Ours)</text>
+<rect x="285" y="209" width="414.6" height="18" rx="4" fill="#5EEAD4"/>
+<polygon points="712.2,213 717.2,218 712.2,223 707.2,218" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="721.2" y="221" font-size="11.5" font-weight="400" fill="#0F172A">0.6526 (EN 0.6724)</text>
+<text x="275" y="252" font-size="12" font-weight="400" fill="#475569" text-anchor="end">Ops-ColQwen3-4B</text>
+<rect x="285" y="240" width="409.4" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="715.3,244 720.3,249 715.3,254 710.3,249" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="724.3" y="252" font-size="11.5" font-weight="400" fill="#475569">0.6445 (EN 0.6774)</text>
+<text x="275" y="283" font-size="12" font-weight="400" fill="#475569" text-anchor="end">Argus-ColQwen3.5-4B</text>
+<rect x="285" y="271" width="384.4" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="692.6,275 697.6,280 692.6,285 687.6,280" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="701.6" y="283" font-size="11.5" font-weight="400" fill="#475569">0.6050 (EN 0.6416)</text>
+<text x="275" y="314" font-size="12" font-weight="400" fill="#0F172A" text-anchor="end">S1+S2: WeMM-0.9B + Docling 2B (Ours)</text>
+<rect x="285" y="302" width="362.7" height="18" rx="4" fill="#5EEAD4"/>
+<polygon points="673.0,306 678.0,311 673.0,316 668.0,311" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="682.0" y="314" font-size="11.5" font-weight="400" fill="#0F172A">0.5709 (EN 0.6107)</text>
+<text x="275" y="345" font-size="12" font-weight="400" fill="#475569" text-anchor="end">NemoRetriever-ColEmbed-1B</text>
+<rect x="285" y="333" width="360.1" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="693.6,337 698.6,342 693.6,347 688.6,342" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="702.6" y="345" font-size="11.5" font-weight="400" fill="#475569">0.5669 (EN 0.6432)</text>
+<text x="275" y="376" font-size="12" font-weight="400" fill="#475569" text-anchor="end">ColQwen2.5-v0.2 (3B)</text>
+<rect x="285" y="364" width="359.3" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="656.3,368 661.3,373 656.3,378 651.3,373" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="665.3" y="376" font-size="11.5" font-weight="400" fill="#475569">0.5656 (EN 0.5844)</text>
+<text x="275" y="407" font-size="12" font-weight="400" fill="#475569" text-anchor="end">Jina-Embeddings-v4 (3.8B)</text>
+<rect x="285" y="395" width="350.2" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="663.3,399 668.3,404 663.3,409 658.3,404" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="672.3" y="407" font-size="11.5" font-weight="400" fill="#475569">0.5512 (EN 0.5955)</text>
+<text x="275" y="438" font-size="12" font-weight="400" fill="#0F172A" text-anchor="end">S1 Only: WeMM-Omni-0.9B Visual (Ours)</text>
+<rect x="285" y="426" width="340.5" height="18" rx="4" fill="#99F6E4"/>
+<polygon points="660.3,430 665.3,435 660.3,440 655.3,435" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="669.3" y="438" font-size="11.5" font-weight="400" fill="#0F172A">0.5359 (EN 0.5907)</text>
+<text x="275" y="469" font-size="12" font-weight="400" fill="#475569" text-anchor="end">ColQwen2-v1.0 (2B)</text>
+<rect x="285" y="457" width="338.1" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="681.0,461 686.0,466 681.0,471 676.0,466" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="690.0" y="469" font-size="11.5" font-weight="400" fill="#475569">0.5322 (EN 0.6233)</text>
+<text x="275" y="500" font-size="12" font-weight="400" fill="#475569" text-anchor="end">ColPali-v1.3 (3B)</text>
+<rect x="285" y="488" width="312.7" height="18" rx="4" fill="#94A3B8"/>
+<polygon points="613.4,492 618.4,497 613.4,502 608.4,497" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="622.4" y="500" font-size="11.5" font-weight="400" fill="#475569">0.4922 (EN 0.5170)</text>
+<rect x="285" y="528" width="12" height="12" rx="2" fill="#0F766E"/>
+<text x="302" y="538" font-size="11" fill="#334155">Ours RSI-3 Peak</text>
+<rect x="420" y="528" width="12" height="12" rx="2" fill="#14B8A6"/>
+<text x="437" y="538" font-size="11" fill="#334155">Ours RSI-1/2</text>
+<rect x="555" y="528" width="12" height="12" rx="2" fill="#D97706"/>
+<text x="572" y="538" font-size="11" fill="#334155">MTEB 9B SOTA</text>
+<rect x="690" y="528" width="12" height="12" rx="2" fill="#94A3B8"/>
+<text x="707" y="538" font-size="11" fill="#334155">MTEB Baselines</text>
+<polygon points="830,529 835,534 830,539 825,534" fill="#1E293B"/>
+<text x="840" y="538" font-size="11" fill="#334155">English-58</text>
+</svg>

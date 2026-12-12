@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
+<rect width="860" height="440" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="26" y="32" font-size="17" font-weight="700" fill="#0F172A">Online Latency &amp; Cost Pareto Frontier (4-Lang ViDoRe v2 Economics)</text>
+<text x="26" y="52" font-size="12" fill="#475569">Single-wave interleaved parallel jev-1.14 strictly dominates 2-wave tournaments (half latency, -40% cost, +1.3 pts higher nDCG@5)</text>
+<line x1="78" y1="316.8" x2="820" y2="316.8" stroke="#F1F5F9" stroke-width="1"/>
+<text x="68" y="320.8" font-size="11" fill="#64748B" text-anchor="end">0.55</text>
+<line x1="78" y1="263.6" x2="820" y2="263.6" stroke="#F1F5F9" stroke-width="1"/>
+<text x="68" y="267.6" font-size="11" fill="#64748B" text-anchor="end">0.60</text>
+<line x1="78" y1="210.4" x2="820" y2="210.4" stroke="#F1F5F9" stroke-width="1"/>
+<text x="68" y="214.4" font-size="11" fill="#64748B" text-anchor="end">0.65</text>
+<line x1="78" y1="157.1" x2="820" y2="157.1" stroke="#F1F5F9" stroke-width="1"/>
+<text x="68" y="161.1" font-size="11" fill="#64748B" text-anchor="end">0.70</text>
+<line x1="78" y1="103.9" x2="820" y2="103.9" stroke="#F1F5F9" stroke-width="1"/>
+<text x="68" y="107.9" font-size="11" fill="#64748B" text-anchor="end">0.75</text>
+<line x1="78.0" y1="72" x2="78.0" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="78.0" y="390" font-size="11" fill="#64748B" text-anchor="middle">0.0s</text>
+<line x1="187.1" y1="72" x2="187.1" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="187.1" y="390" font-size="11" fill="#64748B" text-anchor="middle">0.5s</text>
+<line x1="296.2" y1="72" x2="296.2" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="296.2" y="390" font-size="11" fill="#64748B" text-anchor="middle">1.0s</text>
+<line x1="405.4" y1="72" x2="405.4" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="405.4" y="390" font-size="11" fill="#64748B" text-anchor="middle">1.5s</text>
+<line x1="514.5" y1="72" x2="514.5" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="514.5" y="390" font-size="11" fill="#64748B" text-anchor="middle">2.0s</text>
+<line x1="623.6" y1="72" x2="623.6" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="623.6" y="390" font-size="11" fill="#64748B" text-anchor="middle">2.5s</text>
+<line x1="732.7" y1="72" x2="732.7" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+<text x="732.7" y="390" font-size="11" fill="#64748B" text-anchor="middle">3.0s</text>
+<line x1="78" y1="370" x2="820" y2="370" stroke="#CBD5E1" stroke-width="1.5"/>
+<line x1="78" y1="72" x2="78" y2="370" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="449.0" y="422" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">Online End-to-End Query Latency (seconds, cached Stage 2)</text>
+<text x="22" y="221.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" transform="rotate(-90 22 221.0)">4-Lang nDCG@5</text>
+<line x1="78" y1="201.9" x2="820" y2="201.9" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="814" y="195.9" font-size="11" font-weight="600" fill="#B45309" text-anchor="end">Argus-ColQwen3.5-9B SOTA (0.6579)</text>
+<polyline points="78.7,331.8 192.1,207.6 219.9,162.4 388.8,141.5 418.2,102.2" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-opacity="0.7"/>
+<circle cx="78.7" cy="331.8" r="6.0" fill="#64748B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="88.7" y="323.8" font-size="11.5" font-weight="600" fill="#0F172A">S1 Visual (0.9B)</text>
+<text x="88.7" y="337.8" font-size="10.5" fill="#475569">0.5359 | 0.00s | $0</text>
+<circle cx="192.1" cy="207.6" r="6.0" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"/>
+<text x="202.1" y="221.6" font-size="11.5" font-weight="600" fill="#0F172A">v1 Top-10 (save 31% OCR)</text>
+<text x="202.1" y="235.6" font-size="10.5" fill="#475569">0.6526 | 0.52s | $0.0003/q</text>
+<circle cx="219.9" cy="162.4" r="6.0" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+<text x="231.9" y="154.4" font-size="11.5" font-weight="600" fill="#0F172A">RSI-1 Top-10 BiDir (0 extra OCR)</text>
+<text x="231.9" y="168.4" font-size="10.5" fill="#475569">0.6951 | 0.65s | $0.0007/q</text>
+<circle cx="388.8" cy="141.5" r="6.0" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="400.8" y="151.5" font-size="11.5" font-weight="600" fill="#0F172A">RSI-2 Vis Top-20 Wave-1</text>
+<text x="400.8" y="165.5" font-size="10.5" fill="#475569">0.7147 | 1.42s | $0.0007/q</text>
+<circle cx="701.3" cy="139.4" r="5.0" fill="#94A3B8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="546.3" y="127.4" font-size="11.5" font-weight="400" fill="#0F172A">RSI-2 Vis Top-20 2-Wave</text>
+<text x="546.3" y="141.4" font-size="10.5" fill="#475569">0.7167 | 2.86s | $0.0013/q</text>
+<circle cx="418.2" cy="102.2" r="7.5" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
+<text x="430.2" y="92.2" font-size="11.5" font-weight="700" fill="#0F172A">RSI-3 Hybrid Top-30 Wave-1 (Winner)</text>
+<text x="430.2" y="106.2" font-size="10.5" fill="#475569">0.7516 | 1.56s | $0.0010/q</text>
+<circle cx="746.2" cy="116.3" r="5.0" fill="#94A3B8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="571.2" y="132.3" font-size="11.5" font-weight="400" fill="#0F172A">RSI-3 Hybrid Top-30 2-Wave</text>
+<text x="571.2" y="146.3" font-size="10.5" fill="#475569">0.7384 | 3.06s | $0.0017/q</text>
+</svg>

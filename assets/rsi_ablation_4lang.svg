@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">
+<rect width="860" height="420" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="26" y="32" font-size="17" font-weight="700" fill="#0F172A">Cross-Lingual Breakdown Across All 4 Official Languages (nDCG@5)</text>
+<text x="26" y="52" font-size="12" fill="#475569">Consistent +8.5 to +10.2 point gains over Argus-ColQwen3.5-9B across English, French, Spanish, and German</text>
+<line x1="68" y1="315.8" x2="825" y2="315.8" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="319.8" font-size="11" fill="#64748B" text-anchor="end">0.50</text>
+<line x1="68" y1="281.5" x2="825" y2="281.5" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="285.5" font-size="11" fill="#64748B" text-anchor="end">0.55</text>
+<line x1="68" y1="247.2" x2="825" y2="247.2" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="251.2" font-size="11" fill="#64748B" text-anchor="end">0.60</text>
+<line x1="68" y1="213.0" x2="825" y2="213.0" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="217.0" font-size="11" fill="#64748B" text-anchor="end">0.65</text>
+<line x1="68" y1="178.8" x2="825" y2="178.8" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="182.8" font-size="11" fill="#64748B" text-anchor="end">0.70</text>
+<line x1="68" y1="144.5" x2="825" y2="144.5" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="148.5" font-size="11" fill="#64748B" text-anchor="end">0.75</text>
+<line x1="68" y1="110.2" x2="825" y2="110.2" stroke="#F1F5F9" stroke-width="1"/>
+<text x="58" y="114.2" font-size="11" fill="#64748B" text-anchor="end">0.80</text>
+<line x1="68" y1="350" x2="825" y2="350" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="92.6" y="253.6" width="24" height="96.4" rx="3" fill="#94A3B8"/>
+<rect x="121.6" y="190.3" width="24" height="159.7" rx="3" fill="#D97706"/>
+<text x="133.6" y="185.3" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="middle">0.683</text>
+<rect x="150.6" y="164.1" width="24" height="185.9" rx="3" fill="#38BDF8"/>
+<rect x="179.6" y="144.3" width="24" height="205.7" rx="3" fill="#14B8A6"/>
+<rect x="208.6" y="120.5" width="24" height="229.5" rx="3" fill="#0F766E"/>
+<text x="220.6" y="115.5" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">0.785</text>
+<text x="162.6" y="372" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">English</text>
+<rect x="281.9" y="296.5" width="24" height="53.5" rx="3" fill="#94A3B8"/>
+<rect x="310.9" y="221.4" width="24" height="128.6" rx="3" fill="#D97706"/>
+<text x="322.9" y="216.4" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="middle">0.638</text>
+<rect x="339.9" y="185.3" width="24" height="164.7" rx="3" fill="#38BDF8"/>
+<rect x="368.9" y="184.3" width="24" height="165.7" rx="3" fill="#14B8A6"/>
+<rect x="397.9" y="155.6" width="24" height="194.4" rx="3" fill="#0F766E"/>
+<text x="409.9" y="150.6" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">0.734</text>
+<text x="351.9" y="372" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">French</text>
+<rect x="471.1" y="301.0" width="24" height="49.0" rx="3" fill="#94A3B8"/>
+<rect x="500.1" y="213.6" width="24" height="136.4" rx="3" fill="#D97706"/>
+<text x="512.1" y="208.6" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="middle">0.649</text>
+<rect x="529.1" y="203.0" width="24" height="147.0" rx="3" fill="#38BDF8"/>
+<rect x="558.1" y="183.5" width="24" height="166.5" rx="3" fill="#14B8A6"/>
+<rect x="587.1" y="155.5" width="24" height="194.5" rx="3" fill="#0F766E"/>
+<text x="599.1" y="150.5" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">0.734</text>
+<text x="541.1" y="372" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">Spanish</text>
+<rect x="660.4" y="313.4" width="24" height="36.6" rx="3" fill="#94A3B8"/>
+<rect x="689.4" y="205.0" width="24" height="145.0" rx="3" fill="#D97706"/>
+<text x="701.4" y="200.0" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="middle">0.662</text>
+<rect x="718.4" y="176.2" width="24" height="173.8" rx="3" fill="#38BDF8"/>
+<rect x="747.4" y="162.7" width="24" height="187.3" rx="3" fill="#14B8A6"/>
+<rect x="776.4" y="142.0" width="24" height="208.0" rx="3" fill="#0F766E"/>
+<text x="788.4" y="137.0" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">0.754</text>
+<text x="730.4" y="372" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">German</text>
+<rect x="115" y="390" width="12" height="12" rx="2" fill="#94A3B8"/>
+<text x="132" y="400" font-size="11.5" fill="#334155">S1 WeMM-0.9B</text>
+<rect x="251" y="390" width="12" height="12" rx="2" fill="#D97706"/>
+<text x="268" y="400" font-size="11.5" fill="#334155">Argus-9B SOTA</text>
+<rect x="387" y="390" width="12" height="12" rx="2" fill="#38BDF8"/>
+<text x="404" y="400" font-size="11.5" fill="#334155">RSI-1 Top-10</text>
+<rect x="523" y="390" width="12" height="12" rx="2" fill="#14B8A6"/>
+<text x="540" y="400" font-size="11.5" fill="#334155">RSI-2 Vis Top-20</text>
+<rect x="659" y="390" width="12" height="12" rx="2" fill="#0F766E"/>
+<text x="676" y="400" font-size="11.5" fill="#334155">RSI-3 Hybrid Top-30</text>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "dataset": "vidore/economics_reports_v2",
+  "mteb_task": "Vidore2EconomicsReportsRetrieval",
+  "metric": "ndcg_at_5",
+  "source": "https://github.com/embeddings-benchmark/results",
+  "fetched_date": "2026-12-12",
+  "note": "Official MTEB single-stage visual document retriever scores across the 4 language subsets (58 queries each, 232 total).",
+  "models": [
+    {"model": "vidore/colpali-v1.3", "params_b": 3.0, "avg_4lang": 0.4922, "english": 0.5170, "french": 0.4861, "spanish": 0.4916, "german": 0.4740},
+    {"model": "vidore/colqwen2-v1.0", "params_b": 2.0, "avg_4lang": 0.5322, "english": 0.6233, "french": 0.5061, "spanish": 0.5231, "german": 0.4761},
+    {"model": "nomic-ai/colnomic-embed-multimodal-3b", "params_b": 3.0, "avg_4lang": 0.5453, "english": 0.5865, "french": 0.5334, "spanish": 0.5335, "german": 0.5279},
+    {"model": "DataScience-UIBK/Argus-Colqwen3.5-2b-v0", "params_b": 2.0, "avg_4lang": 0.5455, "english": 0.5717, "french": 0.5186, "spanish": 0.5551, "german": 0.5365},
+    {"model": "jinaai/jina-embeddings-v4", "params_b": 3.8, "avg_4lang": 0.5512, "english": 0.5955, "french": 0.5189, "spanish": 0.5279, "german": 0.5624},
+    {"model": "nomic-ai/colnomic-embed-multimodal-7b", "params_b": 7.0, "avg_4lang": 0.5564, "english": 0.5955, "french": 0.5620, "spanish": 0.5207, "german": 0.5472},
+    {"model": "TomoroAI/tomoro-colqwen3-embed-4b", "params_b": 4.0, "avg_4lang": 0.5630, "english": 0.5910, "french": 0.5318, "spanish": 0.5706, "german": 0.5585},
+    {"model": "vidore/colqwen2.5-v0.2", "params_b": 3.0, "avg_4lang": 0.5656, "english": 0.5844, "french": 0.5331, "spanish": 0.5732, "german": 0.5717},
+    {"model": "nvidia/llama-nemoretriever-colembed-1b-v1", "params_b": 1.0, "avg_4lang": 0.5669, "english": 0.6432, "french": 0.5322, "spanish": 0.5477, "german": 0.5446},
+    {"model": "DataScience-UIBK/Argus-Colqwen3.5-4b-v0", "params_b": 4.0, "avg_4lang": 0.6050, "english": 0.6416, "french": 0.5980, "spanish": 0.5804, "german": 0.6001},
+    {"model": "OpenSearch-AI/Ops-Colqwen3-4B", "params_b": 4.0, "avg_4lang": 0.6445, "english": 0.6774, "french": 0.6191, "spanish": 0.6407, "german": 0.6409},
+    {"model": "DataScience-UIBK/Argus-Colqwen3.5-9b-v0", "params_b": 9.0, "avg_4lang": 0.6579, "english": 0.6832, "french": 0.6377, "spanish": 0.6491, "german": 0.6617}
+  ]
+}
