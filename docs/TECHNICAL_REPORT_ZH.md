@@ -142,3 +142,22 @@ RSI-1 已吃掉 Stage 1 Top-10 理论上限（`0.7774`）的 `89.4%`。保持 0.
 1. **通用文档 / 经济财报场景**：Stage 2 干净 Markdown 切片（`0.5709`）优于原始带标签 DocLang（`0.5413`），Stage 3 直接信任 `jev-1.14` 交错单波 + `0.10` Stage 1 破平即可；而在**重 LaTeX 公式学术论文场景**，保留原始 `<formula>` DocLang 标签与多信号混合更能锁定符号级匹配。
 2. **大库冷启动 / 低延迟预算**：首选 **RSI-1 按需 Top-10**，无需预解析全库（省 31%–55% OCR），`0.65s` 响应即稳压 9B 单阶段视觉模型 +3.7 分。
 3. **高价值核心文档库 / 极限精度**：一次性离线跑完 `Granite-Docling V2 2B`（千页文档单卡 3090 仅约 1 小时、约 `$0.30`），线上启用 **RSI-3 `Adaptive_Z4` + 交错 3×10 单波**，`1.56s`、每问 7 厘钱即可稳定输出 `0.75+ nDCG@5` 与 `0.90+ MRR@10`。
+
+---
+
+## 8. 与 OpenResearch (`orx`) 联动用于论文精搜
+
+本仓库同时内置了 `orx` 学术检索桥接层（`src/omni_docling_rag/orx_paper_rag.py`、`scripts/orx_rag_cli.py`）与 OpenResearch 全局技能（`skills/omni-docling-rag/SKILL.md`），形成“论文级广召回 + 页/公式/表格级精定位”的四阶段闭环：
+
+1. **Stage 0（`orx` 论文发现 / alphaXiv 个人库同步）**：并行调用 `orx discover embedding` 与 `orx discover keyword` 做 RRF 论文级召回，或直接同步 `orx alphaxiv library --json` 下的个人文件夹及本地 PDF 目录；
+2. **Stage 1（无 OCR 视觉建库）**：`WeMM-Omni-0.9B` 按页编码（约 `220 ms/页`），先不跑任何 OCR；
+3. **Stage 2（显存自适应按需精解析）**：根据 `nvidia-smi` 实时剩余显存自动选择 `batch_size`，仅对 Top-K 候选页懒加载 `Granite-Docling V2 2B` 提取 LaTeX 公式、OTSL 表格与 `512×512` 元素坐标，支持 `--mode formula` 2.7× 极速公式模式，用完即卸载显存；
+4. **Stage 3（学术精排 `jev-1.14`）**：压缩 Markdown 表格 + 排斥参考文献/目录页 + 交错单波并行打分 + `0.10` Stage 1 破平，返回论文标题、arXiv 链接、精确页码、公式与表格坐标。
+
+```bash
+orx skills add skills/omni-docling-rag/SKILL.md
+python scripts/orx_rag_cli.py sync-alphaxiv --folder "灵巧手"
+python scripts/orx_rag_cli.py discover "dexterous in-hand manipulation" --papers 4 --top-k 10
+python scripts/orx_rag_cli.py query "retargeting and RL training objective" --top-k 10
+```
+

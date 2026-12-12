@@ -113,8 +113,33 @@ python scripts/generate_charts.py
 
 ---
 
+## OpenResearch (`orx`) Academic Paper Search Integration
+
+Beyond the ViDoRe v2 benchmark, this repository ships a native **OpenResearch (`orx`)** integration (`scripts/orx_rag_cli.py` + `skills/omni-docling-rag/SKILL.md`) that turns `orx`'s paper-level discovery into **page-, formula-, and table-level precision search**:
+
+```bash
+# 1. Register as a global OpenResearch skill (available across all `orx` projects)
+orx skills add skills/omni-docling-rag/SKILL.md
+
+# 2. One-command discover + fetch PDFs + visual index + on-demand Docling V2 + jev-1.14 rerank
+python scripts/orx_rag_cli.py discover "dexterous in-hand manipulation retargeting" --papers 4 --top-k 10
+
+# 3. Sync your personal alphaXiv library (all folders or one folder) — fast Stage-1 visual index only
+python scripts/orx_rag_cli.py sync-alphaxiv --folder "灵巧手"
+
+# 4. Precision query over synced alphaXiv + local PDFs (returns page #, LaTeX formulas, tables, 512x512 bboxes)
+python scripts/orx_rag_cli.py query "retargeting and RL training objective" --top-k 10
+python scripts/orx_rag_cli.py query "loss function derivation" --mode formula --top-k 8   # ~2.7x faster
+python scripts/orx_rag_cli.py ingest /path/to/local_pdfs 2502.16420 --folder refs
+```
+
+---
+
 ## Repository Structure
 
+- `src/omni_docling_rag/orx_paper_rag.py` — End-to-end `orx` × Omni-Docling-RAG engine (`orx discover` RRF, `orx alphaxiv library` sync, PDF caching, VRAM-adaptive batched Docling V2, academic `jev-1.14` reranker).
+- `scripts/orx_rag_cli.py` — CLI (`discover`, `sync-alphaxiv`, `ingest`, `query`, `status`).
+- `skills/omni-docling-rag/SKILL.md` — Native OpenResearch skill (`orx skills add`).
 - `src/omni_docling_rag/docling_worker.py` — Batched left-padded `Granite-Docling V2` (`2B`/`500M`) worker with XML CDATA sanitizer, 512×512 bbox extractor, and OOM fallback.
 - `src/omni_docling_rag/compact_md.py` — Markdown table padding compactor + query-anchored row preservation.
 - `src/omni_docling_rag/reranker_jev.py` — Single-wave interleaved parallel `jev-1.14` cross-reranker with exact token & `list_cost` accounting.
